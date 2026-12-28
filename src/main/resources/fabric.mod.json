@@ -2,7 +2,7 @@
 	"schemaVersion": 1,
 	"id": "levelz_se",
 	"version": "${version}",
-	"name": "LevelZ x Spell Engine",
+	"name": "LevelZ x Spell Engine (RPG Series Tweaks)",
 	"description": "Gates Spell Engine spells behind LevelZ skill levels: weapons you cannot use yet block casting, and datapack rules can put skill requirements on spells, spell tags and tiers.",
 	"authors": [
 		"Fichte"
