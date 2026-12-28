@@ -1,0 +1,48 @@
+{
+	"schemaVersion": 1,
+	"id": "levelz_se",
+	"version": "${version}",
+	"name": "LevelZ x Spell Engine",
+	"description": "Gates Spell Engine spells behind LevelZ skill levels: weapons you cannot use yet block casting, and datapack rules can put skill requirements on spells, spell tags and tiers.",
+	"authors": [
+		"Fichte"
+	],
+	"contact": {
+		"homepage": "https://github.com/ProfessorFichte/LevelZ-x-Spell-Engine",
+		"sources": "https://github.com/ProfessorFichte/LevelZ-x-Spell-Engine",
+		"issues": "https://github.com/ProfessorFichte/LevelZ-x-Spell-Engine/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/levelz_se/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.levelz_se.LevelZXSpellEngine"
+		],
+		"client": [
+			"com.levelz_se.client.LevelZXSpellEngineClient"
+		],
+		"fabric-datagen": [
+			"com.levelz_se.datagen.LevelZSEDataGenerator"
+		]
+	},
+	"mixins": [
+		"levelz_se.client.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"levelz": "*",
+		"spell_engine": ">=1.10.9 <1.11"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.discord": "https://discord.gg/AShKd5XrTu",
+				"modmenu.kofi": "https://ko-fi.com/fichteee"
+			}
+		}
+	}
+}

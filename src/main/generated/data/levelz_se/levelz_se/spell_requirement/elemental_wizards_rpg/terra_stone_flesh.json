@@ -1,0 +1,9 @@
+{
+  "skills": {
+    "defense": 2,
+    "magic": 3
+  },
+  "spells": [
+    "elemental_wizards_rpg:terra_stone_flesh"
+  ]
+}

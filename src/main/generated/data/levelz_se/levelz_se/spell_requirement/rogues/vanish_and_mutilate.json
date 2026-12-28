@@ -1,0 +1,10 @@
+{
+  "skills": {
+    "agility": 6,
+    "melee": 12
+  },
+  "spells": [
+    "rogues:vanish",
+    "rogues:mutilate"
+  ]
+}

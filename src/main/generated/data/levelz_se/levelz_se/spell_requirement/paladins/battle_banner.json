@@ -1,0 +1,9 @@
+{
+  "skills": {
+    "magic": 12,
+    "melee": 6
+  },
+  "spells": [
+    "paladins:battle_banner"
+  ]
+}

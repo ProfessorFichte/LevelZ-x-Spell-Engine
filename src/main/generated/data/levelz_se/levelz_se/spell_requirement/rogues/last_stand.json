@@ -1,0 +1,9 @@
+{
+  "skills": {
+    "constitution": 6,
+    "melee": 12
+  },
+  "spells": [
+    "rogues:last_stand"
+  ]
+}

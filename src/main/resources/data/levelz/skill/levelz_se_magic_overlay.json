@@ -1,0 +1,29 @@
+{
+  "magic": {
+    "replace": true,
+    "id": 5,
+    "key": "magic",
+    "level": 20,
+    "attributes": [
+      {
+        "type": "spell_power:generic",
+        "operation": "ADD_VALUE",
+        "value": 0.2
+      }
+    ],
+    "bonus": [
+      {
+        "level": 20,
+        "key": "potionEffectChance"
+      },
+      {
+        "level": 10,
+        "key": "healthAbsorption"
+      },
+      {
+        "level": 1,
+        "key": "damageReflection"
+      }
+    ]
+  }
+}

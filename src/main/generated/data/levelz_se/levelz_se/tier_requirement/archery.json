@@ -1,0 +1,14 @@
+{
+  "schools": [
+    "spell_power:physical_ranged",
+    "spell_power:fire_ranged",
+    "spell_power:frost_ranged"
+  ],
+  "skill": "archery",
+  "tiers": {
+    "1": 1,
+    "2": 3,
+    "3": 6,
+    "4": 12
+  }
+}

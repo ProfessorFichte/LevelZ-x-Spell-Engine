@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "com.levelz_se.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"HudMessagesMixin",
+		"SpellTooltipMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

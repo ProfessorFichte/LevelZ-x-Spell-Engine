@@ -1,0 +1,9 @@
+{
+  "skills": {
+    "archery": 12,
+    "magic": 6
+  },
+  "spells": [
+    "archers:magic_arrow"
+  ]
+}

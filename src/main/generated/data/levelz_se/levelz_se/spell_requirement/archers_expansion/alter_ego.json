@@ -1,0 +1,9 @@
+{
+  "skills": {
+    "agility": 6,
+    "archery": 12
+  },
+  "spells": [
+    "archers_expansion:alter_ego"
+  ]
+}

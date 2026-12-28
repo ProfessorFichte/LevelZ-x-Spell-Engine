@@ -1,0 +1,9 @@
+{
+  "skills": {
+    "magic": 3,
+    "melee": 2
+  },
+  "spells": [
+    "paladins:blessed_strikes"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "skills": {
+    "archery": 3,
+    "magic": 2
+  },
+  "spells": [
+    "archers:entangling_roots"
+  ]
+}

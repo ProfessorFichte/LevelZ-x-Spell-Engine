@@ -1,0 +1,18 @@
+{
+  "command.levelz_se.export": "Exported the requirements of %s spells to %s",
+  "command.levelz_se.export.failed": "Couldn't write the export, check the log",
+  "hud.levelz_se.needs": "Needs %s",
+  "hud.levelz_se.needs_weapon": "Needs %s to cast with %s",
+  "text.autoconfig.levelz_se.option.builtInRequirements": "Use the requirements that come with this mod",
+  "text.autoconfig.levelz_se.option.creativeBypass": "Creative mode ignores requirements",
+  "text.autoconfig.levelz_se.option.mergeMode": "When several rules match a spell",
+  "text.autoconfig.levelz_se.option.restrictCastingByWeaponLevel": "Block casting while holding a weapon you can't use yet",
+  "text.autoconfig.levelz_se.option.showMetRequirements": "Show requirements you already meet in tooltips",
+  "text.autoconfig.levelz_se.option.spellRequirements": "Use spell requirement files",
+  "text.autoconfig.levelz_se.option.tierRequirements": "Use tier requirement files",
+  "text.autoconfig.levelz_se.title": "LevelZ x Spell Engine",
+  "text.levelz_se.and": " and ",
+  "text.levelz_se.or": " or ",
+  "text.levelz_se.skill_level": "%s Level %s",
+  "tooltip.levelz_se.requires": "Requires %s"
+}

@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "skills": {
+    "magic": 6,
+    "melee": 12
+  },
+  "spells": [
+    "forcemaster_rpg:asal"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "skills": {
+    "constitution": 6,
+    "magic": 12
+  },
+  "spells": [
+    "elemental_wizards_rpg:aqua_healing_rain"
+  ]
+}

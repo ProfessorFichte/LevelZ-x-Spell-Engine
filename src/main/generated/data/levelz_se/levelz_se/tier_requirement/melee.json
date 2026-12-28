@@ -1,0 +1,15 @@
+{
+  "schools": [
+    "spell_power:physical_melee",
+    "spell_power:physical_melee_dual",
+    "spell_power:rage_melee",
+    "spell_power:witcher_melee"
+  ],
+  "skill": "melee",
+  "tiers": {
+    "1": 1,
+    "2": 3,
+    "3": 6,
+    "4": 12
+  }
+}

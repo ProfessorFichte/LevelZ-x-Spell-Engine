@@ -1,0 +1,9 @@
+{
+  "skills": {
+    "defense": 3,
+    "magic": 6
+  },
+  "spells": [
+    "wizards:frost_shield"
+  ]
+}

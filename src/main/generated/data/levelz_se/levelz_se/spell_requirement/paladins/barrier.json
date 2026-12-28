@@ -1,0 +1,9 @@
+{
+  "skills": {
+    "defense": 6,
+    "magic": 12
+  },
+  "spells": [
+    "paladins:barrier"
+  ]
+}

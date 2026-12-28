@@ -1,0 +1,9 @@
+{
+  "skills": {
+    "agility": 3,
+    "melee": 6
+  },
+  "spells": [
+    "rogues:shadow_step"
+  ]
+}

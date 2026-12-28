@@ -1,0 +1,9 @@
+{
+  "skills": {
+    "agility": 6,
+    "melee": 12
+  },
+  "spells": [
+    "witcher_rpg:whirl"
+  ]
+}
